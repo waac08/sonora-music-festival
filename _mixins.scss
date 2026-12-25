@@ -1,0 +1,35 @@
+@use "variables" as *;
+
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+@mixin respond-tablet {
+  @media (min-width: $breakpoint-tablet) {
+    @content; // @include dendikten sonra mixin içinde yazılan kod
+  }
+}
+
+@mixin respond-desktop {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
+
+
+@mixin gradient-text($from, $to, $stop: 0) {
+  background: linear-gradient(to right, $from $stop, $to);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
