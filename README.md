@@ -54,3 +54,9 @@ This project was created to improve my frontend development skills and practice 
 ---
 
 **Developed by [waac08](https://github.com/waac08)**
+
+## 🌐 Live Demo
+
+Check out the live website:
+
+**[SONORA Music Festival – Live Website](https://waac08.github.io/sonora-music-festival/)**
